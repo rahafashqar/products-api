@@ -1,0 +1,48 @@
+@media screen and (max-width:993px){
+    .products .input-group{
+        width: 400px !important;
+    }
+    .createProductForm{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+@media screen and (max-width:768px){
+    .details{
+        text-align: center;
+    }
+}
+@media screen and (max-width:766px){
+    .createProductForm{
+        width: 100% !important;
+    }
+}
+@media screen and (max-width:758px){
+    .products .card_parent{
+        display: flex;
+        justify-content: center;
+    }
+}
+@media screen and (max-width:500px){
+    .products select{
+        margin-bottom: 20px;
+    }
+}
+@media screen and (max-width:485px){
+    .products .input-group{
+        width: 320px !important;
+    }
+}
+@media screen and (max-width:460px){
+    .products{
+        text-align: center;
+    }
+    .products label{
+       display: none;
+    }
+}
+@media screen and (max-width:368px){
+    .products select{
+        margin-bottom: 10px !important;
+    }
+}

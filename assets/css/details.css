@@ -1,0 +1,21 @@
+html{
+    --primaryColor: #c5a645;
+    --mainFont:"Poiret One", sans-serif;
+    --subFont:"League Spartan", sans-serif;
+}
+.details{
+    font-family: var(--mainFont);
+}
+.details .product_img{
+    background-color: #2A2A2A;
+    border: 3px var(--primaryColor) solid ;
+}
+.details .review{
+    transition: box-shadow .5s;
+}
+.details .review:hover{
+    box-shadow: 0 1px 10px var(--primaryColor), 0 0 15px var(--primaryColor);
+}
+.details .reviewerEmail{
+    word-break: break-word;
+}

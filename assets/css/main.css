@@ -1,0 +1,195 @@
+html{
+    --primaryColor: #c5a645;
+    --mainFont:"Poiret One", sans-serif;
+    --subFont:"League Spartan", sans-serif;
+}
+.text_primaryColor{
+    color: var(--primaryColor);
+}
+.bg_primaryColor{
+    background-color: var(--primaryColor);
+}
+header .cart_shopping_icon i,
+footer .social i:hover
+{
+    transition: color .3s;
+}
+header .cart_shopping_icon i:hover,
+footer .social i:hover
+{
+    color: #fff !important;
+}
+
+/*header*/
+header{
+    font-family:var(--subFont);
+}
+header .navbar{
+    letter-spacing: 3px;
+}
+header img{
+    width: 50px;
+}
+.nav-link:focus, .nav-link:hover {
+    color: #fff;
+}
+header .cart_shopping_icon{
+    cursor: pointer;
+}
+header .cart_shopping_icon::after{
+    content: "0";
+    font-size: 10px;
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: var(--primaryColor);
+    color: #fff;
+    text-align: center;
+    padding-left: 2px;
+    padding-top: 1px;
+}
+
+
+/*hero section*/
+
+/*اعدادات لتعديل شكل ظهور صورةالhero*/
+.hero img{
+    height: 600px;
+    width: 90%;
+}
+.hero h1, .hero h2{
+    font-family: var(--mainFont);
+    font-size: 70px;
+}
+.hero .carousel-caption{
+    width: fit-content;
+    left: 181px;
+    bottom: 113px;
+}
+.hero .carousel-caption button{
+    background-color: var(--primaryColor);
+    font-size: 13px;
+    letter-spacing: 3px;
+    transition: all .3s;
+}
+.hero .carousel-caption button:hover{
+    background-color: #fff;
+    color: var(--primaryColor) !important;
+}
+/*عشان عنوان الهيرو يدخل من اليسار*/
+.slide_in_from_left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slide_in_from_left 1s ease-out forwards;
+}
+@keyframes slide_in_from_left {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/*عشان البوتون في الهيرو تدخل من اليمين*/
+.slide_in_from_right {
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slide_in_from_right 1s ease-out forwards;
+}
+@keyframes slide_in_from_right {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.category_form_select{
+    margin-top: 100px !important;
+    background-color: #2A2A2A;
+    font-family: var(--mainFont);
+    color: var(--primaryColor);
+    border-color: var(--primaryColor)
+}
+.category_form_select.form-select:focus {
+    border-color: var(--primaryColor);
+    box-shadow: 0 0 0 .25rem rgba(170, 186, 90, 0.25);
+}
+/*start of products section*/
+.products{
+    padding-top: 50px;
+}
+.products .card{
+    background-color: #2A2A2A;
+    height: 520px;
+    cursor: pointer;
+    transition: all .6s;
+    user-select: none;
+}
+.products .card:hover{
+   box-shadow: 0 4px 10px rgba(192, 183, 183, 0.5), 0 0 15px rgba(198, 187, 187, 0.549);
+}
+.products .card .card-title,
+.products .card .price,
+.products .card .rate
+{
+    font-family: var(--mainFont);
+}
+.products .card .card-text{
+    font-family: var(--subFont);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.products .Btns{
+    bottom: 10px;
+    left: 70px;
+}
+.products .card .btn{
+    font-family: var(--subFont);
+    font-weight: 240;
+    transition: all .4s;
+}
+.products .card .details_btn:hover {
+    color: var(--bs-btn-hover-color);
+    background-color: var(--primaryColor);
+    opacity: .7;
+}
+.products .card .delete_btn{
+    background-color: rgb(112, 13, 13);
+}
+.products .card .delete_btn:hover {
+    opacity: .7;
+}
+.products .see_more_btn{
+    background-color: #2A2A2A;
+    font-family: var(--mainFont);
+    color: var(--primaryColor);
+    border: 1px solid var(--primaryColor);
+    transition: .5s;
+}
+.products .see_more_btn:hover{
+    background-color: white;
+    font-weight: 700;
+}
+/*end of products section*/
+
+/**/
+footer img{
+    width: 190px;
+}
+footer .footer_content{
+    color: #d4d4d4;
+    font-size: 11px;
+    line-height: 23px;
+    letter-spacing: 0.2em;
+}
+footer .footer_content .inner_span
+{
+    color: #777;
+}
+footer .footer_content a{
+    color: #d4d4d4;
+}
+
+/**/

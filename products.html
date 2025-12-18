@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RShop - Products</title>
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+    <!--bootstrap-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--main , products css and responsive css-->
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="./assets/css/products.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+
+    <link rel="icon" href="./assets/images/logo.webp" />
+  </head>
+  <body class="bg-black">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-black text-uppercase p-0 pt-3">
+        <div class="container">
+          <img
+            src="./assets/images/logo.webp"
+            alt="Shop logo"
+          />
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fa-solid fa-bars fa-lg" style="color: #c5a645"></i>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav gap-3">
+              <li class="nav-item">
+                <a
+                  class="nav-link text_primaryColor"
+                  aria-current="page"
+                  href="./index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" aria-current="page" href="#"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text_primaryColor"
+                  aria-current="page"
+                  href="./create.html"
+                  >Create</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="cart_shopping_icon position-relative">
+            <i
+              class="fa-solid fa-cart-shopping fa-lg"
+              style="color: #c5a645"
+            ></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="products">
+      <div class="container">
+        <select
+          class="form-select select-sort bg_primaryColor border-0 my-5 d-inline-block" aria-label="Default select example">
+          <option selected>Sort By</option>
+          <option value="title">Title</option>
+          <option value="price">Price</option>
+        </select>
+        <label class="text-white ms-4" for="select-order">Order By</label>
+        <select id="select-order"
+          class="form-select select-order bg_primaryColor border-0 d-inline-block" aria-label="Default select example">
+          <option selected value="asc">Ascending</option>
+          <option value="desc">Descending</option>
+        </select>
+        <div class="input-group flex-nowrap w-25 m-auto mb-5">
+          <input type="search" class="form-control search_input" placeholder="Search..." />
+        </div>
+        <div class="row g-4"></div>
+        <nav aria-label="Page navigation example">
+          <ul class="pagination d-flex justify-content-center my-5"></ul>
+        </nav>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer_content d-flex flex-column justify-content-center align-items-center gap-4 pt-3 pb-5 fw-normal">
+          <img
+        src="./assets/images/logo.webp"
+        alt="Shop logo"
+      />
+      <div class="social d-flex align-items-center gap-3">
+            <a href="https://www.facebook.com/Elated-Themes-1889004714470831/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-facebook-f fs-6" style="color: #c5a645"></i></a>
+            <a href="https://twitter.com/ElatedThemes?lang=en" target="_blank" class="text-decoration-none"><i class="fa-brands fa-twitter fs-6" style="color: #c5a645"></i></a>
+            <a href="https://www.instagram.com/elatedthemes/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-instagram fs-6" style="color: #c5a645"></i></a>
+          </div>
+            <span class="text-center">© 2019 <span class="inner_span">QODE INTERACTIVE</span> , ALL RIGHTS RESERVED • RShop •
+            <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/75002+Paris,+France/@48.8675641,2.3418013,17z/data=!3m1!4b1!4m5!3m4!1s0x47e66e3c954c68fd:0x1c0b82c6e1d85110!8m2!3d48.8675641!4d2.34399">75002 PARIS</a>
+             • 
+             <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/11+Boulevard+Montmartre,+75002+Paris,+France/@48.8717048,2.3420329,17z/data=!4m13!1m7!3m6!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!2s11+Boulevard+Montmartre,+75002+Paris,+France!3b1!8m2!3d48.8715109!4d2.341904!3m4!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!8m2!3d48.8715109!4d2.341904">11 BOULEVARD MONTMARTRE</a>
+            </span>
+          </div>
+      </div>
+    </footer>
+    <!--bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!--Sweet alert2-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!--axios-->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!--products js-->
+    <script src="./assets/js/products.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+html{
+    --primaryColor: #c5a645;
+    --secondaryColor:#50505089;
+    --mainFont:"Poiret One", sans-serif;
+    --subFont:"League Spartan", sans-serif;
+}
+.text_primaryColor{
+    color: var(--primaryColor);
+}
+.bg_primaryColor{
+    background-color: var(--primaryColor);
+}
+.products label{
+    font-family: var(--mainFont);
+}
+.products select{
+    width: 170px;
+    font-family: var(--mainFont);
+    font-weight: 600;
+}
+.products .search_input{
+    background-color: var(--secondaryColor);
+    border: var(--primaryColor) 1px solid;
+    color: var(--primaryColor);
+    font-family: var(--mainFont);
+}
+.products .search_input::placeholder{
+    color: var(--primaryColor);
+}
+.products .form-control:focus {
+    box-shadow: 0 0 0 .25rem var(--secondaryColor);
+}
+.products .form-select:focus {
+    box-shadow: 0 0 0 .25rem var(--secondaryColor);
+}
+.products .pagination .page-item button{
+    background-color: #000;
+    border: 1px var(--primaryColor) solid;
+    color: var(--primaryColor);
+}
+.products .pagination .active{
+    background-color: var(--secondaryColor) !important;
+}
+.page-link:focus {
+    box-shadow: none;
+}

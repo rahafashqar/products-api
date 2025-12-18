@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RShop - Home page</title>
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+    <!--bootstrap-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--main css and responsive css-->
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <link rel="icon" href="./assets/images/logo.webp" />
+  </head>
+  <body class="bg-black">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-black text-uppercase p-0 pt-3">
+        <div class="container">
+          <img
+            src="./assets/images/logo.webp"
+            alt="Shop logo"
+          />
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fa-solid fa-bars fa-lg" style="color: #c5a645"></i>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav gap-3">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white"
+                  aria-current="page"
+                  href="#"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text_primaryColor"
+                  aria-current="page"
+                  href="./products.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text_primaryColor"
+                  aria-current="page"
+                  href="./create.html"
+                  >Create</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="cart_shopping_icon position-relative">
+            <i
+              class="fa-solid fa-cart-shopping fa-lg"
+              style="color: #c5a645"
+            ></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero pt-4">
+      <div class="container">
+        <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="./assets/images/image1.webp"
+                class="d-block m-auto"
+                alt="Kanif perfume bottle in water surrounded by moss"
+              />
+              <div
+                class="carousel-caption d-none d-md-block position-absolute text-start"
+              >
+                <h1 class="fw-normal slide_in_from_left">
+                  Pure Artistry,<br />Always Fresh
+                </h1>
+                <button
+                  type="button"
+                  class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right"
+                >
+                  ORDER NOW
+                </button>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./assets/images/image2.webp"
+                class="d-block m-auto"
+                alt="Elegant silver ring with a small diamond displayed on black surface"
+              />
+              <div
+                class="carousel-caption d-none d-md-block position-absolute text-start"
+              >
+                <h2 class="fw-normal slide_in_from_left">
+                  Pure Sparkle<br />Tells Your Story
+                </h2>
+                <button
+                  type="button"
+                  class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right"
+                >
+                  ORDER NOW
+                </button>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./assets/images/image3.webp"
+                class="d-block m-auto"
+                alt="Sleek black tech devices including a smartphone, a smartwatch, and wireless earbuds with a charging case on a dark surface"
+              />
+              <div
+                class="carousel-caption d-none d-md-block position-absolute text-start"
+              >
+                <h2 class="fw-normal slide_in_from_left">
+                  Smart, Fast,<br />Effortless
+                </h2>
+                <button
+                  type="button"
+                  class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right"
+                >
+                  ORDER NOW
+                </button>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <select
+        class="form-select category_form_select m-auto w-75 text-center"
+        aria-label="Default select example"
+      >
+        <option selected>Open this select menu</option>
+      </select>
+
+      <section class="products">
+        <div class="container">
+          <div class="row g-4"></div>
+          <div class="d-flex my-5">
+            <a href="./products.html" class="btn see_more_btn px-5 w-100">See more</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="pt-1">
+      <div class="container">
+        <div class="footer_content d-flex flex-column justify-content-center align-items-center gap-4 py-5 fw-normal">
+          <img
+        src="./assets/images/logo.webp"
+        alt="Shop logo"
+      />
+      <div class="social d-flex align-items-center gap-3">
+            <a href="https://www.facebook.com/Elated-Themes-1889004714470831/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-facebook-f fs-6" style="color: #c5a645"></i></a>
+            <a href="https://twitter.com/ElatedThemes?lang=en" target="_blank" class="text-decoration-none"><i class="fa-brands fa-twitter fs-6" style="color: #c5a645"></i></a>
+            <a href="https://www.instagram.com/elatedthemes/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-instagram fs-6" style="color: #c5a645"></i></a>
+          </div>
+            <span class="text-center">© 2019 <span class="inner_span">QODE INTERACTIVE</span> , ALL RIGHTS RESERVED • RShop •
+            <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/75002+Paris,+France/@48.8675641,2.3418013,17z/data=!3m1!4b1!4m5!3m4!1s0x47e66e3c954c68fd:0x1c0b82c6e1d85110!8m2!3d48.8675641!4d2.34399">75002 PARIS</a>
+             • 
+             <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/11+Boulevard+Montmartre,+75002+Paris,+France/@48.8717048,2.3420329,17z/data=!4m13!1m7!3m6!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!2s11+Boulevard+Montmartre,+75002+Paris,+France!3b1!8m2!3d48.8715109!4d2.341904!3m4!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!8m2!3d48.8715109!4d2.341904">11 BOULEVARD MONTMARTRE</a>
+            </span>
+          </div>
+      </div>
+    </footer>
+    <!--bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!--Sweet alert2-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!--axios-->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!--main js-->
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

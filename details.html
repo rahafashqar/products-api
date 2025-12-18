@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RShop - Product details</title>
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+    <!--bootstrap-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--details css and responsive css-->
+    <link rel="stylesheet" href="./assets/css/details.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <link rel="icon" href="./assets/images/logo.webp" />
+</head>
+<body class="bg-black">
+    
+    
+    <main>
+        <section class="details text-white pt-5">
+            <div class="container">
+                <div class="d-flex flex-column gap-2">
+                 <h1 class="product_title"></h1>
+                 <div class="row row_image"></div>
+                 <span class="category mt-3">Category : </span>
+                 <span class="brand">Brand : </span>
+                 <span class="price">Price : </span>
+                 <span class="discountPercentage">Discount Percentage : </span>
+                 <div class="row row_meta"></div>
+                 <span class="availabilityStatus">Availability Status : </span>
+                 <span class="stock">Stock : </span>
+                 <p class="description">Description : </p>
+                 <div class="row row_review mb-4"></div>
+                 <span class="warrantyInformation">Warranty Information : </span>
+                 <span class="returnPolicy">Return Policy : </span>
+                 <span class="shippingInformation">Shipping Information : </span>
+                 <span class="metaInfo pb-5">Meta Info :<br/></span>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+
+    <!--bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!--axios-->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!--details js-->
+    <script src="./assets/js/details.js"></script>
+</body>
+</html>

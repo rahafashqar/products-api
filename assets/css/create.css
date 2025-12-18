@@ -1,0 +1,40 @@
+html{
+    --primaryColor: #c5a645;
+    --secondaryColor:#50505089;
+    --mainFont:"Poiret One", sans-serif;
+    --subFont:"League Spartan", sans-serif;
+}
+.text_primaryColor{
+    color: var(--primaryColor);
+}
+.bg_primaryColor{
+    background-color: var(--primaryColor);
+}
+h1{
+    font-family: var(--mainFont);
+}
+.createProductForm{
+    font-family: var(--mainFont);
+}
+.createProductForm .form-control {
+    background-color: var(--secondaryColor);
+    border: var(--primaryColor) 1px solid;
+    color: #fff;
+}
+.createProductForm .form-control:focus {
+    box-shadow: 0 0 0 .25rem var(--secondaryColor);
+}
+.createProductForm .form-control-description{
+    min-height: 150px;
+}
+.createProductForm label{
+    color: var(--primaryColor);
+}
+.form-floating label::after { /* عشان البوتستراب بحط باك جراوند ابيض لليبل في التيكست ايريا*/
+    background-color: transparent !important;
+}
+.createProductForm button:hover{
+    background-color: #fff;
+    color: var(--primaryColor);
+}
+
